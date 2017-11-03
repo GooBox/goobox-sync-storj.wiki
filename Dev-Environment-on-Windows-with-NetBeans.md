@@ -19,6 +19,7 @@
 
 1. Call `Run > Build Project` from the main menu to build the source code.
 1. Call `Run > Set Project Configuration > Customize...` from the main menu.
+1. Select the `Run` category.
 1. Select `io.goobox.sync.storj.App` for `Main class`.
 1. Set the location of the extracted sync app (step 3 from Prerequisites) as the `Working directory`.
 1. Click `OK` to save the changes.
